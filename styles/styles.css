@@ -1,0 +1,49 @@
+body{
+  width:800px;
+  margin: 0.5rem auto;
+}
+main{
+  border:1px solid black;
+  padding:0.5rem;
+}
+.box{
+  background-color:gray;
+  height:50px;
+  flex:1;
+}
+.first-container,.second-container,.third-container,.fourth-container{
+  display:flex;
+  background-color:lightblue;
+}
+.first-container{
+  padding:10px;
+  gap:10px;
+}
+.second-container{
+  padding:15px;
+  gap:15px;
+}
+.third-container{
+  padding:12px;
+  gap:12px;
+}
+.double-width{
+  flex:2;
+}
+.box-border{
+  border:2px solid black;
+}
+.fourth-container{
+  flex-direction:column;
+  padding:12px;
+  gap:12px;
+}
+.fourth-container-items{
+  display:flex;
+  gap:12px;
+}
+footer{
+  height:50px;
+  background-color:gray;
+  border:2px solid black
+}
